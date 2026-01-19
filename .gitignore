@@ -1,0 +1,35 @@
+# Environment files
+.env
+.env.*
+!/env.example
+
+# Composer
+/vendor/
+
+# Node
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel storage & cache
+/storage/*.key
+/storage/logs/*
+/storage/framework/*
+!/storage/framework/.gitignore
+
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# IDE / Editor
+/.idea/
+/.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Tests / temp
+.phpunit.result.cache
+
+# Vite / build
+/public/build
